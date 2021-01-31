@@ -1,1 +1,1 @@
-Welcome to the pirix wiki!
+To install piRIX, follow the instructions in README.md.
